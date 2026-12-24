@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hello world, I'm CassandraBreeze
 
-<!--
-**CassandraBreeze/CassandraBreeze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · Learning in public
 
-Here are some ideas to get you started:
+> Hi! Frontend engineer • C & Linux • comics & self-hosting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- Python, Go & Rust, C#, Java & Kotlin, JavaScript & Node.js, Bash, C++
+
+### About me
+
+- 📍 Based in Durban South Africa
+- 🎯 Interested in CSS and distributed systems
+- 🌱 Learning Vietnamese and Czech
+- 💬 Ask me about Linux
+
+_Feel free to reach out if something here resonates._
